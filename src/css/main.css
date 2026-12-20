@@ -133,6 +133,7 @@ fieldset.widget:nth-child(3) {
     align-items:    center;
     text-align:     center;
     padding-bottom: 10px;
+    padding-top:    10px;
 }
 
 div.music > a > img {
@@ -141,18 +142,19 @@ div.music > a > img {
 }
 
 .music-container {
-    display: flex;
-    flex-direction: row;
-    gap: 20px;
-    flex-wrap: wrap;
-    justify-content: center;
+    display:            flex;
+    flex-direction:     row;
+    gap:                20px;
+    max-width:          1400px;
+    flex-wrap:          wrap;
+    justify-content:    center;
 }
 
 .music img {
-    height: 230px;
-    width: 230px;
-    margin: 10px;
-    border-radius: 10px;
+    height:         230px;
+    width:          230px;
+    margin:         10px;
+    border-radius:  10px;
 }
 
 @media screen and (max-width: 768px) {
